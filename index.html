@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>🌤️ Weather</h1>
+    <form id="weather-form">
+      <input
+        id="city"
+        type="text"
+        placeholder="Enter a city (e.g. Seattle)"
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Get Weather</button>
+    </form>
+
+    <div id="status" class="status"></div>
+
+    <section id="result" class="result hidden">
+      <h2 id="place"></h2>
+      <p id="temp" class="temp"></p>
+      <p id="desc"></p>
+      <ul class="meta">
+        <li>💨 Wind: <span id="wind"></span></li>
+        <li>💧 Humidity: <span id="humidity"></span></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
